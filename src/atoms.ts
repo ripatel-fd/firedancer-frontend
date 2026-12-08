@@ -32,7 +32,7 @@ import {
 import { searchLeaderSlotsAtom } from "./features/LeaderSchedule/atoms";
 import { selectedSlotAtom } from "./features/Overview/SlotPerformance/atoms";
 import { atomFamily } from "jotai/utils";
-import memoize from "micro-memoize";
+import memoize from "./memoize";
 import { numQuickSearchSlots } from "./features/SlotDetails/const";
 import { Duration } from "luxon";
 import { createRingBuffer } from "./ringBuffer";

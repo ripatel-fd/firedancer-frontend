@@ -18,7 +18,7 @@ import {
   clusterPythtestColor,
   clusterUnknownColor,
 } from "./colors";
-import memoize from "micro-memoize";
+import memoize from "./memoize";
 
 export function getLeaderSlots(epoch: Epoch, pubkey: string) {
   return epoch.leader_slots.reduce<number[]>((leaderSlots, pubkeyIndex, i) => {

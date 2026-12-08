@@ -1,7 +1,7 @@
 import { slotsPerLeader } from "../consts";
 import { atom, useAtomValue } from "jotai";
 import { slotPublishAtomFamily } from "../atoms";
-import memoize from "micro-memoize";
+import memoize from "../memoize";
 import { getSlotGroupLeader } from "../utils";
 
 const leaderGroupSkippedAtom = memoize(

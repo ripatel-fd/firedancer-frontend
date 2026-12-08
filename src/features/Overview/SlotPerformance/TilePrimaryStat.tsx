@@ -4,7 +4,7 @@ import { liveTilePrimaryMetricAtom } from "../../../api/atoms";
 import { Text } from "@radix-ui/themes";
 import type { TilePrimaryMetric } from "../../../api/types";
 import { selectedSlotAtom } from "./atoms";
-import byteSize from "byte-size";
+import { formatSIBytes } from "../../../utils";
 import { useSlotQueryResponseDetailed } from "../../../hooks/useSlotQuery";
 import { memo, useMemo } from "react";
 
@@ -50,15 +50,12 @@ function getFormatted(type: keyof TilePrimaryMetric, value?: number) {
   if (value === undefined || value === -1) return "-";
 
   if (type === "net_in" || type === "net_out") {
-    const bytes = value * 8;
-    const bsRes = byteSize(value * 8, {
-      precision: bytes > 1_000_000_000 ? 2 : 0,
-    });
-    const bits = Number(bsRes.value);
     if (!value) return "0";
-
-    const unit = bsRes.unit.replace("B", "b");
-    return `${bits} ${unit}/s`;
+    const bits = value * 8;
+    const formatted = formatSIBytes(bits, bits > 1_000_000_000 ? 2 : 0);
+    const num = Number(formatted.value);
+    const unit = formatted.unit.replace("B", "b");
+    return `${num} ${unit}/s`;
   }
 
   if (

@@ -1,4 +1,4 @@
-import memoize from "micro-memoize";
+import memoize from "../memoize";
 import { keyTimeoutAtom } from "../atomUtils";
 
 const peerIconHasErrorAtom = keyTimeoutAtom();

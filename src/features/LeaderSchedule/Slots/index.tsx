@@ -7,7 +7,6 @@ import { setSlotOverrideScrollAtom } from "../atoms";
 import Search from "../Search";
 import { useUnmount } from "react-use";
 import { resetScrollFuncsAtom } from "./atoms";
-import Hammer from "hammerjs";
 import { useEffect, useRef } from "react";
 import { currentSlotAtom, slotOverrideAtom } from "../../../atoms";
 import styles from "./slots.module.css";
@@ -65,21 +64,41 @@ export default function Slots() {
   useUnmount(() => resetScrolls());
 
   useEffect(() => {
-    if (!ref.current) return;
+    const el = ref.current;
+    if (!el) return;
 
-    const hammer = new Hammer(ref.current);
+    let lastY: number | null = null;
 
-    hammer.get("pan").set({ direction: Hammer.DIRECTION_VERTICAL });
+    const handleTouchStart = (e: TouchEvent) => {
+      if (e.touches.length === 1) {
+        lastY = e.touches[0].clientY;
+      }
+    };
 
-    hammer.on("panup pandown", (e) => {
-      if (!e.pointerType.includes("touch")) return;
+    const handleTouchMove = (e: TouchEvent) => {
+      if (e.touches.length !== 1 || lastY === null) return;
+      const currentY = e.touches[0].clientY;
+      const deltaY = currentY - lastY;
+      lastY = currentY;
+      if (deltaY !== 0) {
+        setScroll(-deltaY * 5);
+      }
+    };
 
-      // eslint-disable-next-line @typescript-eslint/no-unsafe-member-access
-      setScroll(-(e.changedPointers[0]?.["movementY"] ?? 0) * 5);
-    });
+    const handleTouchEnd = () => {
+      lastY = null;
+    };
+
+    el.addEventListener("touchstart", handleTouchStart, { passive: true });
+    el.addEventListener("touchmove", handleTouchMove, { passive: true });
+    el.addEventListener("touchend", handleTouchEnd);
+    el.addEventListener("touchcancel", handleTouchEnd);
 
     return () => {
-      hammer.destroy();
+      el.removeEventListener("touchstart", handleTouchStart);
+      el.removeEventListener("touchmove", handleTouchMove);
+      el.removeEventListener("touchend", handleTouchEnd);
+      el.removeEventListener("touchcancel", handleTouchEnd);
     };
   }, [setScroll]);
 

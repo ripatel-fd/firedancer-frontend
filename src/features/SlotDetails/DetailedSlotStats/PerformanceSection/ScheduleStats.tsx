@@ -3,7 +3,7 @@ import { useAtomValue } from "jotai";
 import { selectedSlotAtom } from "../../../Overview/SlotPerformance/atoms";
 import { isAlpenglowAtom } from "../../../../api/atoms";
 import { useSlotQueryResponseDetailed } from "../../../../hooks/useSlotQuery";
-import byteSize from "byte-size";
+import { formatSIBytes } from "../../../../utils";
 import { SlotDetailsSubSection } from "../SlotDetailsSubSection";
 import { gridGapX, gridGapY } from "../consts";
 import styles from "../detailedSlotStats.module.css";
@@ -19,6 +19,11 @@ const scheduleOutcomes = [
   "fail_slow_path",
   "fail_defer_skip",
 ];
+
+function formatBytes(bytes: number) {
+  const { value, unit } = formatSIBytes(bytes, bytes < 1_000 ? 0 : 1);
+  return `${value} ${unit}`;
+}
 
 export default function SchedulerStats() {
   const selectedSlot = useAtomValue(selectedSlotAtom);
@@ -77,7 +82,7 @@ export default function SchedulerStats() {
               <Text className={styles.label}>Size</Text>
               <Text className={styles.value}>
                 {pending_smallest_bytes != null
-                  ? byteSize(pending_smallest_bytes)?.toString()
+                  ? formatBytes(pending_smallest_bytes)
                   : 0}
               </Text>
             </Flex>
@@ -98,7 +103,7 @@ export default function SchedulerStats() {
             </Text>
             <Text className={styles.value} align="right">
               {pending_smallest_bytes != null
-                ? byteSize(pending_smallest_bytes)?.toString()
+                ? formatBytes(pending_smallest_bytes)
                 : 0}
             </Text>
 
@@ -108,7 +113,7 @@ export default function SchedulerStats() {
             </Text>
             <Text className={styles.value} align="right">
               {pending_vote_smallest_bytes != null
-                ? byteSize(pending_vote_smallest_bytes)?.toString()
+                ? formatBytes(pending_vote_smallest_bytes)
                 : 0}
             </Text>
           </Grid>

@@ -3,7 +3,6 @@ import { useAtomValue } from "jotai";
 import { useRef, useState } from "react";
 import { getSlotStatus, slotDurationAtom } from "../atoms";
 import { isAlpenglowAtom } from "../api/atoms";
-import { buildStyles, CircularProgressbar } from "react-circular-progressbar";
 import { useRafLoop } from "react-use";
 
 import processedIcon from "../assets/check_outline.svg";
@@ -106,6 +105,10 @@ export function PlaceholderIcon({ size }: { size: IconSize }) {
   return <div className={styles[`${size}Icon`]} />;
 }
 
+const loadingStrokeWidth = 25;
+const loadingRadius = 50 - loadingStrokeWidth / 2;
+const loadingCircumference = 2 * Math.PI * loadingRadius;
+
 export function LoadingIcon({ size }: { size: IconSize }) {
   const startRef = useRef(performance.now());
   const slotDuration = useAtomValue(slotDurationAtom);
@@ -119,23 +122,40 @@ export function LoadingIcon({ size }: { size: IconSize }) {
     setProgress(newProgress);
   });
 
+  const dashOffset = loadingCircumference * (1 - progress / 100);
+
   return (
     <Flex
       className={clsx(styles[`${size}Icon`])}
       align="center"
       justify="center"
     >
-      <CircularProgressbar
+      <svg
         className={clsx(styles[`${size}Loading`])}
-        value={progress}
-        styles={buildStyles({
-          trailColor: circularProgressTrailColor,
-          pathColor: circularProgressPathColor,
-          pathTransition: "none",
-        })}
-        strokeWidth={25}
-        maxValue={100}
-      />
+        viewBox="0 0 100 100"
+        aria-hidden="true"
+      >
+        <circle
+          cx={50}
+          cy={50}
+          r={loadingRadius}
+          fill="none"
+          stroke={circularProgressTrailColor}
+          strokeWidth={loadingStrokeWidth}
+        />
+        <circle
+          cx={50}
+          cy={50}
+          r={loadingRadius}
+          fill="none"
+          stroke={circularProgressPathColor}
+          strokeWidth={loadingStrokeWidth}
+          strokeLinecap="round"
+          strokeDasharray={loadingCircumference}
+          strokeDashoffset={dashOffset}
+          transform="rotate(-90 50 50)"
+        />
+      </svg>
     </Flex>
   );
 }

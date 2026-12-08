@@ -3,7 +3,6 @@ import styles from "./slotCardGrid.module.css";
 import { useAtomValue, useSetAtom } from "jotai";
 import { currentSlotAtom, firstProcessedSlotAtom } from "../../../atoms";
 import { useEffect, useRef, useState } from "react";
-import "react-circular-progressbar/dist/styles.css";
 import { useSlotQueryPublish } from "../../../hooks/useSlotQuery";
 import type { SlotPublish } from "../../../api/types";
 import { fixValue } from "../../../utils";

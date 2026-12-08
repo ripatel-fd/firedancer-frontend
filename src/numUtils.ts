@@ -1,4 +1,4 @@
-import memoize from "micro-memoize";
+import memoize from "./memoize";
 import { nsPerMs } from "./consts";
 
 export function getNumOfDecimals(a: number) {

@@ -7,7 +7,7 @@ import {
 } from "../atoms";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useWebSocketSend } from "../api/ws/utils";
-import memoize from "micro-memoize";
+import memoize from "../memoize";
 import type { SendMessage } from "../api/ws/types";
 import { throttle } from "lodash";
 import { useUnmount } from "react-use";
