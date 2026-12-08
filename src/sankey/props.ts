@@ -26,7 +26,7 @@ export const sankeyDefaultProps = {
   layout: "horizontal" as const,
   sort: "auto" as const,
   align: "center" as const,
-  colors: { scheme: "nivo" as const },
+  colors: "#000000",
   nodeThickness: 12,
   nodeSpacing: 12,
   nodeInnerPadding: 0,
@@ -36,7 +36,7 @@ export const sankeyDefaultProps = {
   labelPosition: "inside" as const,
   labelPadding: 9,
   labelOrientation: "horizontal" as const,
-  label: "id",
+  label: "id" as const,
   layers: ["links", "nodes", "labels"] as SankeyLayerId[],
   role: "img",
 };

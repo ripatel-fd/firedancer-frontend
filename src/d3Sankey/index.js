@@ -7,4 +7,3 @@ export {
   right as sankeyRight,
   justify as sankeyJustify,
 } from "./align";
-export { default as sankeyLinkHorizontal } from "./sankeyLinkHorizontal";

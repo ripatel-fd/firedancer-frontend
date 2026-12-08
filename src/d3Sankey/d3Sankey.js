@@ -1,7 +1,7 @@
 /* eslint-disable */
 // From https://github.com/d3/d3-sankey/blob/master/src/sankey.js
 
-import { max, min, sum } from "d3-array";
+import { max, min, sum } from "./arrayUtils.js";
 import { justify } from "./align.js";
 import constant from "./constant.js";
 

@@ -1,5 +1,5 @@
 /* eslint-disable */
-import { min } from "d3-array";
+import { min } from "./arrayUtils.js";
 
 function targetDepth(d) {
   return d.target.depth;

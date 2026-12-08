@@ -2,9 +2,6 @@
 /* eslint-disable @typescript-eslint/no-unsafe-call */
 /* eslint-disable @typescript-eslint/no-unsafe-assignment */
 import { useMemo } from "react";
-import cloneDeep from "lodash/cloneDeep";
-import { usePropertyAccessor, useValueFormatter } from "@nivo/core";
-import { useOrdinalColorScale } from "@nivo/colors";
 import { sankeyAlignmentFromProp } from "./props";
 import { DisplayType } from "./types";
 import type {
@@ -69,7 +66,7 @@ export const computeNodeAndLinks = <
 
   // deep clone is required as the sankey diagram mutates data
   // we need a different identity for correct updates
-  const data = cloneDeep(_data) as unknown as {
+  const data = structuredClone(_data) as unknown as {
     nodes: SankeyNodeDatum<N, L>[];
     links: SankeyLinkDatum<N, L>[];
   };
@@ -175,13 +172,21 @@ export const useSankey = <N extends DefaultNode, L extends DefaultLink>({
     return sankeyAlignmentFromProp(align);
   }, [align]);
 
-  const getColor = useOrdinalColorScale(colors, "id");
+  const getColor = useMemo(() => {
+    if (typeof colors === "function") return colors;
+    return () => colors;
+  }, [colors]);
 
-  const getLabel = usePropertyAccessor<
-    Omit<SankeyNodeDatum<N, L>, "color" | "label">,
-    string
-  >(label);
-  const formatValue = useValueFormatter<number>(valueFormat);
+  const getLabel = useMemo(() => {
+    if (typeof label === "function") return label;
+    return (node: Omit<SankeyNodeDatum<N, L>, "color" | "label">) =>
+      String((node as Record<string, unknown>)[label]);
+  }, [label]);
+
+  const formatValue = useMemo(
+    () => valueFormat ?? ((v: number) => String(v)),
+    [valueFormat],
+  );
 
   const { nodes, links } = useMemo(
     () =>

@@ -1,5 +1,4 @@
 import { useRef, useMemo, useLayoutEffect } from "react";
-import { useDimensions } from "@nivo/core";
 import { sankeyDefaultProps } from "./props";
 import { useSankey } from "./hooks";
 import { sankeyLinkHorizontal, sankeyLinkVertical } from "./links";
@@ -60,7 +59,28 @@ export const Sankey = <
   const gradientCacheRef = useRef<Map<string, CanvasGradient>>(new Map());
 
   const { margin, innerWidth, innerHeight, outerWidth, outerHeight } =
-    useDimensions(width, height, partialMargin);
+    useMemo(() => {
+      const m = {
+        top: partialMargin?.top ?? 0,
+        right: partialMargin?.right ?? 0,
+        bottom: partialMargin?.bottom ?? 0,
+        left: partialMargin?.left ?? 0,
+      };
+      return {
+        margin: m,
+        innerWidth: width - m.left - m.right,
+        innerHeight: height - m.top - m.bottom,
+        outerWidth: width,
+        outerHeight: height,
+      };
+    }, [
+      width,
+      height,
+      partialMargin?.top,
+      partialMargin?.right,
+      partialMargin?.bottom,
+      partialMargin?.left,
+    ]);
 
   const { nodes, links } = useSankey<N, L>({
     data,

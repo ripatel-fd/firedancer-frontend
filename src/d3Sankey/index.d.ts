@@ -8,8 +8,6 @@
 
 // Last module patch version validated against: 0.11
 
-import type { Link } from "d3-shape";
-
 /**
  * A helper interface as an extension reference for user-provided properties of
  * nodes and links in the graph, which are not required or calculated by
@@ -471,31 +469,3 @@ export function sankeyCenter(node: SankeyNode<{}, {}>, n: number): number;
  * @param n Total depth n of the graph  (one plus the maximum node.depth)
  */
 export function sankeyJustify(node: SankeyNode<{}, {}>, n: number): number;
-
-/**
- * Get a horizontal link shape suitable for a Sankey diagram.
- * Source and target accessors are pre-configured and work with the
- * default x- and y- accessors of the link shape generator.
- */
-export function sankeyLinkHorizontal(): Link<
-  any,
-  SankeyLink<{}, {}>,
-  [number, number]
->;
-/**
- * Get a horizontal link shape suitable for a Sankey diagram.
- * Source and target accessors are pre-configured and work with the
- * default x- and y- accessors of the link shape generator.
- *
- * The first generic N refers to user-defined properties contained in the node data passed into
- * Sankey layout generator. These properties are IN EXCESS to the properties explicitly identified in the
- * SankeyNodeMinimal interface.
- *
- * The second generic L refers to user-defined properties contained in the link data passed into
- * Sankey layout generator. These properties are IN EXCESS to the properties explicitly identified in the
- * SankeyLinkMinimal interface.
- */
-export function sankeyLinkHorizontal<
-  N extends SankeyExtraProperties,
-  L extends SankeyExtraProperties,
->(): Link<any, SankeyLink<N, L>, [number, number]>;

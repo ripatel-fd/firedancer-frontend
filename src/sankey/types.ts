@@ -1,12 +1,21 @@
 import type { AriaAttributes } from "react";
-import type {
-  Box,
-  Dimensions,
-  PropertyAccessor,
-  ValueFormat,
-} from "@nivo/core";
-import type { OrdinalColorScaleConfig } from "@nivo/colors";
 import type { SankeyNodeMinimal } from "../d3Sankey";
+
+export interface Box {
+  top?: number;
+  right?: number;
+  bottom?: number;
+  left?: number;
+}
+
+export interface Dimensions {
+  width: number;
+  height: number;
+}
+
+export type PropertyAccessor<Datum, Value> = string | ((datum: Datum) => Value);
+
+export type ValueFormat<Value> = (value: Value) => string;
 
 export interface DefaultNode {
   id: string;
@@ -115,9 +124,9 @@ export interface SankeyCommonProps<
 
   margin: Box;
 
-  colors: OrdinalColorScaleConfig<
-    Omit<SankeyNodeDatum<N, L>, "color" | "label">
-  >;
+  colors:
+    | string
+    | ((node: Omit<SankeyNodeDatum<N, L>, "color" | "label">) => string);
 
   nodeThickness: number;
   nodeSpacing: number;
