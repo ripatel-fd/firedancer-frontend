@@ -2,9 +2,11 @@ import { useAtomValue } from "jotai";
 import { clusterAtom } from "../api/atoms";
 import { ScheduleStrategyEnum } from "../api/entities";
 import type { ScheduleStrategy } from "../api/types";
-import Balanced from "../assets/balanced.svg?react";
-import Performance from "../assets/performance.svg?react";
-import Auction from "../assets/auction.svg?react";
+import {
+  AuctionIcon as Auction,
+  BalancedIcon as Balanced,
+  PerformanceIcon as Performance,
+} from "./Icons";
 import { getClusterColor } from "../utils";
 import { useMemo } from "react";
 import { Tooltip } from "@radix-ui/themes";

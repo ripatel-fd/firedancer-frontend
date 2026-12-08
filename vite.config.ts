@@ -5,7 +5,6 @@ import react from "@vitejs/plugin-react";
 import checker from "vite-plugin-checker";
 import { TanStackRouterVite } from "@tanstack/router-vite-plugin";
 import license from "rollup-plugin-license";
-import svgr from "vite-plugin-svgr";
 
 // The vendored zstd decoder (src/api/worker/zstd/zstd-dec.wasm) is not an
 // npm package, so add its BSD notice to the license report by hand
@@ -65,7 +64,6 @@ export default defineConfig({
   },
   plugins: [
     react(),
-    svgr(),
     TanStackRouterVite(),
 
     checker({

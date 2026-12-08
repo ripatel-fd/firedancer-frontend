@@ -1,7 +1,7 @@
 import { IconButton } from "@radix-ui/themes";
 import clsx from "clsx";
 import styles from "./navigation.module.css";
-import ReadMore from "@material-design-icons/svg/filled/read_more.svg?react";
+import { ReadMoreIcon as ReadMore } from "../../components/Icons";
 import { largeNavToggleHeight, navToggleHeight } from "../../consts";
 import { useSlotsNavigation } from "../../hooks/useSlotsNavigation";
 

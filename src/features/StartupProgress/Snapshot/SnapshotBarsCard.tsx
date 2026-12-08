@@ -6,7 +6,7 @@ import { useValuePerSecond } from "../useValuePerSecond";
 import { bootProgressPhaseAtom } from "../atoms";
 import { useAtomValue } from "jotai";
 import { memo, useEffect, useMemo } from "react";
-import StorageIcon from "@material-design-icons/svg/filled/storage.svg?react";
+import { StorageIcon } from "../../../components/Icons";
 import { compactSingleDecimalFormatter } from "../../../numUtils";
 import Progress from "../../../components/Progress";
 import { formatByteValue } from "./utils";

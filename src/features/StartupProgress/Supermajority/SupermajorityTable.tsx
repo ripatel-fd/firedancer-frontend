@@ -1,7 +1,9 @@
 import { Box, Flex, type FlexProps, Text } from "@radix-ui/themes";
 import { ChevronRightIcon, ChevronDownIcon } from "@radix-ui/react-icons";
-import FiberManualRecordIcon from "@material-design-icons/svg/filled/fiber_manual_record.svg?react";
-import FiberManualRecordIconOutlined from "@material-design-icons/svg/outlined/fiber_manual_record.svg?react";
+import {
+  FiberManualRecordIcon,
+  FiberManualRecordOutlinedIcon as FiberManualRecordIconOutlined,
+} from "../../../components/Icons";
 import baseStyles from "./supermajority.module.css";
 import styles from "./supermajorityTable.module.css";
 import clsx from "clsx";

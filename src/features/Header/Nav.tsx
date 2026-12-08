@@ -2,12 +2,14 @@ import { DropdownMenu } from "radix-ui";
 import styles from "./nav.module.css";
 import type { ButtonProps } from "@radix-ui/themes";
 import { Button, Flex, Text } from "@radix-ui/themes";
-import SsidChartIcon from "@material-design-icons/svg/filled/ssid_chart.svg?react";
-import AssessmentIcon from "@material-design-icons/svg/filled/assessment.svg?react";
-import CalendarMonthIcon from "@material-design-icons/svg/filled/calendar_month.svg?react";
-import CampaignIcon from "@material-design-icons/svg/filled/campaign.svg?react";
-import AccountBalanceIcon from "@material-design-icons/svg/filled/account_balance.svg?react";
-import KeyboardArrowDownIcon from "@material-design-icons/svg/filled/keyboard_arrow_down.svg?react";
+import {
+  AccountBalanceIcon,
+  AssessmentIcon,
+  CalendarMonthIcon,
+  CampaignIcon,
+  KeyboardArrowDownIcon,
+  SsidChartIcon,
+} from "../../components/Icons";
 import { Link } from "@tanstack/react-router";
 import clsx from "clsx";
 import type { FC, SVGProps } from "react";

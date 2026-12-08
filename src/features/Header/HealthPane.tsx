@@ -1,9 +1,11 @@
 import { Flex, Text } from "@radix-ui/themes";
-import HowToVoteIcon from "@material-design-icons/svg/filled/how_to_vote.svg?react";
-import LayersIcon from "@material-design-icons/svg/filled/layers.svg?react";
-import CycloneIcon from "@material-design-icons/svg/filled/cyclone.svg?react";
-import ReplayIcon from "@material-design-icons/svg/filled/replay_circle_filled.svg?react";
-import BuilderIcon from "@material-design-icons/svg/filled/view_in_ar.svg?react";
+import {
+  BuilderIcon,
+  CycloneIcon,
+  HowToVoteIcon,
+  LayersIcon,
+  ReplayIcon,
+} from "../../components/Icons";
 import { useMemo, type FC, type SVGProps } from "react";
 import styles from "./healthPane.module.css";
 import clsx from "clsx";
