@@ -2,8 +2,8 @@ import { useEffect, type PropsWithChildren } from "react";
 import { Portal } from "radix-ui";
 import { useAtomValue } from "jotai";
 import { containerElAtom } from "../atoms";
-import { useMeasure } from "react-use";
-import type { UseMeasureRect } from "react-use/lib/useMeasure";
+import { useMeasure } from "../hooks/useCommon";
+import type { UseMeasureRect } from "../hooks/useCommon";
 
 interface OffscreenProbeProps {
   onMeasured: (measureRect: UseMeasureRect) => void;

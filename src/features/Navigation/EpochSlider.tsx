@@ -20,7 +20,7 @@ import { Slider } from "radix-ui";
 import warning from "../../assets/warning_16dp_FF5353_FILL1_wght400_GRAD0_opsz20.svg";
 import green_flag from "../../assets/flag.svg";
 import styles from "./epochSlider.module.css";
-import { useInterval, useMeasure, useUnmount } from "react-use";
+import { useInterval, useMeasure, useUnmount } from "../../hooks/useCommon";
 import clsx from "clsx";
 import { useThrottledCallback } from "use-debounce";
 import { isScrollingAtom } from "./atoms";

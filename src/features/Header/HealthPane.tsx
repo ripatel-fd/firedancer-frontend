@@ -7,7 +7,7 @@ import BuilderIcon from "@material-design-icons/svg/filled/view_in_ar.svg?react"
 import { useMemo, type FC, type SVGProps } from "react";
 import styles from "./healthPane.module.css";
 import clsx from "clsx";
-import { useMedia } from "react-use";
+import { useMedia } from "../../hooks/useCommon";
 import { useAtomValue } from "jotai";
 import { blockEngineAtom, healthAtom } from "../../api/atoms";
 import PopoverDropdown from "../../components/PopoverDropdown";
@@ -18,7 +18,7 @@ import type {
   TurbineHealth,
   VoteHealth,
 } from "../../api/types";
-import { startCase } from "lodash";
+import { startCase } from "../../commonUtils";
 
 enum HealthStatus {
   Healthy,

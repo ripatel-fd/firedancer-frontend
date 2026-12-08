@@ -17,13 +17,13 @@ import {
   slotNavWidth,
   slotNavWithoutListWidth,
 } from "../../consts";
-import AutoSizer from "react-virtualized-auto-sizer";
+import AutoSizer from "../../components/AutoSizer";
 import NavFilterToggles from "./NavFilterToggles";
 import EpochSlider from "./EpochSlider";
 import clsx from "clsx";
 import styles from "./navigation.module.css";
 import NavCollapseToggle from "./NavCollapseToggle";
-import { useMedia } from "react-use";
+import { useMedia } from "../../hooks/useCommon";
 import { useSlotsNavigation } from "../../hooks/useSlotsNavigation";
 import { selectedSlotAtom } from "../Overview/SlotPerformance/atoms";
 import { useAtomValue, useSetAtom } from "jotai";

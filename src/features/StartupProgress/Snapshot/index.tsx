@@ -1,6 +1,6 @@
 import { Flex } from "@radix-ui/themes";
 import bodyStyles from "../body.module.css";
-import { useMedia } from "react-use";
+import { useMedia } from "../../../hooks/useCommon";
 import { useAtomValue } from "jotai";
 import { bootProgressAtom } from "../../../api/atoms";
 import { BootPhaseEnum } from "../../../api/entities";

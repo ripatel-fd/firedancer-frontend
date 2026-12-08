@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { useInterval } from "react-use";
+import { useInterval } from "../../hooks/useCommon";
 
 /**
  * Append new value, and delete stale values.

@@ -2,7 +2,7 @@ import { Flex, Text } from "@radix-ui/themes";
 import { useAtomValue } from "jotai";
 import styles from "./catchingUp.module.css";
 import clsx from "clsx";
-import { useMeasure } from "react-use";
+import { useMeasure } from "../../../hooks/useCommon";
 import {
   catchingUpContainerElAtom,
   catchingUpStartSlotAtom,

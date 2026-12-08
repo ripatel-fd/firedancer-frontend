@@ -15,7 +15,7 @@ import { useMemo } from "react";
 import styles from "./detailedSlotStats.module.css";
 import { formatTimeNanos } from "../../../utils";
 import { TimePopoverDropdown } from "../../../components/TimePopoverDropdown";
-import { useMedia } from "react-use";
+import { useMedia } from "../../../hooks/useCommon";
 import CopyButton from "../../../components/CopyButton";
 import MonoText from "../../../components/MonoText";
 import clsx from "clsx";

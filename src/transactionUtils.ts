@@ -1,4 +1,4 @@
-import { max } from "lodash";
+import { max } from "./commonUtils";
 import type { SlotTransactions } from "./api/types";
 import { TxnState } from "./features/Overview/SlotPerformance/TransactionBarsCard/consts";
 

@@ -4,7 +4,7 @@ import { useRef, useState } from "react";
 import { getSlotStatus, slotDurationAtom } from "../atoms";
 import { isAlpenglowAtom } from "../api/atoms";
 import { buildStyles, CircularProgressbar } from "react-circular-progressbar";
-import { useRafLoop } from "react-use";
+import { useRafLoop } from "../hooks/useCommon";
 
 import processedIcon from "../assets/check_outline.svg";
 import processedSkippedIcon from "../assets/check_outline_skipped.svg";

@@ -4,7 +4,7 @@ import {
   slowDateTimeNow,
   type DurationOptions,
 } from "../utils";
-import { useHarmonicIntervalFn, useUpdate } from "react-use";
+import { useHarmonicIntervalFn, useUpdate } from "./useCommon";
 
 export function useRelativeTime(target?: DateTime, options?: DurationOptions) {
   const update = useUpdate();

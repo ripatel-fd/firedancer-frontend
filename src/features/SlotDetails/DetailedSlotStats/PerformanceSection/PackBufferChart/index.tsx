@@ -3,7 +3,7 @@ import { useAtomValue } from "jotai";
 import { useSlotQueryResponseDetailed } from "../../../../../hooks/useSlotQuery";
 import { useMemo, useState } from "react";
 import type uPlot from "uplot";
-import AutoSizer from "react-virtualized-auto-sizer";
+import AutoSizer from "../../../../../components/AutoSizer";
 import UplotReact from "../../../../../uplotReact/UplotReact";
 import {
   chartAxisColor,

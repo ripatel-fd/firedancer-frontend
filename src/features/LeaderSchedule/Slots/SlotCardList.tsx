@@ -13,7 +13,7 @@ import {
   slotOverrideAtom,
 } from "../../../atoms";
 import { searchLeaderSlotsAtom } from "../atoms";
-import { useMedia } from "react-use";
+import { useMedia } from "../../../hooks/useCommon";
 import PreloadCardList from "./PreloadCardList";
 import { getSlotCards } from "./slotsUtils";
 import {

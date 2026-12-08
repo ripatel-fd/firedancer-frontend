@@ -6,7 +6,7 @@ import CardValidatorSummary, {
   CardValidatorSummaryTablet,
   CardValidatorSummaryMobile,
 } from "./CardValidatorSummary";
-import { useMedia } from "react-use";
+import { useMedia } from "../../../hooks/useCommon";
 import clsx from "clsx";
 import { useSlotQueryPublish } from "../../../hooks/useSlotQuery";
 import { useSlotInfo } from "../../../hooks/useSlotInfo";

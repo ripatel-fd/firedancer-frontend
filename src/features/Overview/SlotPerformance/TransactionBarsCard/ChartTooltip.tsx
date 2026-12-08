@@ -27,7 +27,7 @@ import { solDecimals, txnErrorCodeMap } from "../../../../consts";
 import { peersListAtom } from "../../../../atoms";
 import { getTxnStateDurations } from "../../../../transactionUtils";
 import { useSlotTransactionsContext } from "../../../SlotDetails/SlotTransactionsContext";
-import { sum, values } from "lodash";
+import { sum, values } from "../../../../commonUtils";
 import CopyButton from "../../../../components/CopyButton";
 
 export default function ChartTooltip() {

@@ -4,7 +4,7 @@ import type uPlot from "uplot";
 import { chartAxisColor, gridLineColor, gridTicksColor } from "../../../colors";
 import type { AlignedData } from "uplot";
 import { xRangeMs } from "../../../api/worker/cache/shreds/shredsCalc";
-import { useMeasure, useRafLoop } from "react-use";
+import { useMeasure, useRafLoop } from "../../../hooks/useCommon";
 import {
   shredsProgressionPlugin,
   shredsXScaleKey,

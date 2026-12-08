@@ -34,11 +34,15 @@ import {
   filterArrivalDataAtom,
   filteredTxnIdxAtom,
 } from "../atoms";
-import { groupBy, max } from "lodash";
+import { groupBy, max } from "../../../../../commonUtils";
 import type { CSSProperties } from "react";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import ToggleGroupControl from "./ToggleGroupControl";
-import { useMeasure, useMedia, useUnmount } from "react-use";
+import {
+  useMeasure,
+  useMedia,
+  useUnmount,
+} from "../../../../../hooks/useCommon";
 import { FilterEnum, TxnState } from "../consts";
 import ToggleControl from "./ToggleControl";
 import toggleControlStyles from "./toggleControl.module.css";

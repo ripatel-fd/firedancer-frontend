@@ -5,7 +5,7 @@ import "uplot/dist/uPlot.min.css";
 import { txnBarsPlugin } from "./txnBarsPlugin";
 import { getDefaultStore, useAtomValue, useSetAtom } from "jotai";
 import UplotReact from "../../../../uplotReact/UplotReact";
-import { useMeasure } from "react-use";
+import { useMeasure } from "../../../../hooks/useCommon";
 import { useDebounce } from "use-debounce";
 import type { SlotTransactions } from "../../../../api/types";
 import { tooltipTxnIdxAtom, tooltipTxnStateAtom } from "./chartTooltipAtoms";

@@ -21,7 +21,7 @@ import {
   slotNavHeight,
   slotsPerLeader,
 } from "../../consts";
-import { useMeasure } from "react-use";
+import { useMeasure } from "../../hooks/useCommon";
 import { Link } from "@tanstack/react-router";
 import styles from "./slotNavigation.module.css";
 import clsx from "clsx";
@@ -30,7 +30,7 @@ import { skippedSlotsAtom } from "../../api/atoms";
 import { StatusIcon } from "../../components/StatusIcon";
 import { useSlotQueryPublish } from "../../hooks/useSlotQuery";
 import { getSlotGroupLeader } from "../../utils";
-import { clamp } from "lodash";
+import { clamp } from "../../commonUtils";
 
 const navigationTop = clusterIndicatorHeight + headerHeight;
 const itemGroupContainerGap = 4;

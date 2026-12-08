@@ -11,7 +11,7 @@ import {
 } from "../atoms";
 import type { DurationOptions } from "../utils";
 import { getDurationText } from "../utils";
-import { useHarmonicIntervalFn } from "react-use";
+import { useHarmonicIntervalFn } from "./useCommon";
 
 export default function useNextSlot({
   showNowIfCurrent,

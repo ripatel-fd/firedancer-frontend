@@ -13,8 +13,8 @@ import { Bars } from "../../StartupProgress/Bars";
 import TileSparkLine from "../SlotPerformance/TileSparkLine";
 import type { Priority } from "../../../api/types";
 import clsx from "clsx";
-import { clamp } from "lodash";
-import { useHarmonicIntervalFn } from "react-use";
+import { clamp } from "../../../commonUtils";
+import { useHarmonicIntervalFn } from "../../../hooks/useCommon";
 import {
   memo,
   useEffect,

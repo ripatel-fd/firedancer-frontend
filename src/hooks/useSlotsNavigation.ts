@@ -2,7 +2,7 @@ import { narrowNavMedia } from "../consts";
 import { useCurrentRoute } from "./useCurrentRoute";
 import { useAtom } from "jotai";
 import { _isNavCollapsedAtom } from "../atoms";
-import { useMedia } from "react-use";
+import { useMedia } from "./useCommon";
 
 export function useSlotsNavigation() {
   const isNarrowScreen = useMedia(narrowNavMedia);

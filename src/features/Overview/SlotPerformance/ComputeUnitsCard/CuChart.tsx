@@ -1,6 +1,6 @@
 import { useCallback, useMemo, useRef } from "react";
 import type { SlotTransactions } from "../../../../api/types";
-import AutoSizer from "react-virtualized-auto-sizer";
+import AutoSizer from "../../../../components/AutoSizer";
 import UplotReact from "../../../../uplotReact/UplotReact";
 import uPlot from "uplot";
 import { lamportsPerSol } from "../../../../consts";

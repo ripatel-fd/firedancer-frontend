@@ -14,7 +14,7 @@ import usePeerTableQuery, { type SortOrder } from "./usePeerTableQuery";
 import { Box, Flex, Reset, Separator, Table, Text } from "@radix-ui/themes";
 import { lamportsPerSol } from "../../../consts";
 import { CaretDownIcon, CaretUpIcon } from "@radix-ui/react-icons";
-import { useKey } from "react-use";
+import { useKey } from "../../../hooks/useCommon";
 import { copyToClipboard, formatBytesAsBits } from "../../../utils";
 import styles from "./peerTable.module.css";
 import clsx from "clsx";

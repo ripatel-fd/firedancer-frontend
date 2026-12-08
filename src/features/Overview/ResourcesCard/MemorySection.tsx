@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { sortBy, sumBy } from "lodash";
+import { sortBy, sumBy } from "../../../commonUtils";
 import { Flex } from "@radix-ui/themes";
 import { useAtomValue } from "jotai";
 import { liveSystemResourcesAtom, tilesAtom } from "../../../api/atoms";

@@ -27,7 +27,7 @@ import type { PeerUpdateInfo } from "../../../api/types";
 import { usePeer } from "../../../hooks/usePeer";
 import { usePeerInfo } from "../../../hooks/usePeerInfo";
 import ClientIcons from "../../../components/ClientIcons";
-import { useMeasure } from "react-use";
+import { useMeasure } from "../../../hooks/useCommon";
 import { formatStake, getStakePct } from "./utils";
 import { Virtuoso } from "react-virtuoso";
 import AnimatedInteger from "../../../components/AnimatedInteger";

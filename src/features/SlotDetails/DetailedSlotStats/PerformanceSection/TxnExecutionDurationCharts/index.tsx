@@ -1,6 +1,6 @@
 import { Box } from "@radix-ui/themes";
 import { useCallback, useMemo, useState } from "react";
-import AutoSizer from "react-virtualized-auto-sizer";
+import AutoSizer from "../../../../../components/AutoSizer";
 import uPlot, { type AlignedData, type Options } from "uplot";
 import UplotReact from "../../../../../uplotReact/UplotReact";
 import { getDurationWithUnits } from "../../../../Overview/SlotPerformance/TransactionBarsCard/chartUtils";

@@ -1,6 +1,6 @@
 import { Box } from "@radix-ui/themes";
 import { useRef, useMemo } from "react";
-import AutoSizer from "react-virtualized-auto-sizer";
+import AutoSizer from "../../../components/AutoSizer";
 import { isDefined } from "../../../utils";
 
 const strokeLineWidth = 2;

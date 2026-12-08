@@ -8,7 +8,7 @@ import {
   type GetTxnBundleStats,
   type SlotTransactionsContextValue,
 } from "./SlotTransactionsContext";
-import { sum, values } from "lodash";
+import { sum, values } from "../../commonUtils";
 import { defaultIncomeMaxValue, type Durations, type FeeStats } from "./const";
 import { getPaidTxnFees, getPaidTxnTips } from "../../utils";
 

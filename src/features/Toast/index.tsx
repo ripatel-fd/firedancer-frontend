@@ -2,7 +2,7 @@ import styles from "./toast.module.css";
 import { Text } from "@radix-ui/themes";
 import { SocketState } from "../../api/ws/types";
 import { useEffect, useState } from "react";
-import { useMount, usePrevious } from "react-use";
+import { useMount, usePrevious } from "../../hooks/useCommon";
 import { animated, useSpring } from "@react-spring/web";
 import { useAtomValue } from "jotai";
 import { socketStateAtom } from "../../api/ws/atoms";

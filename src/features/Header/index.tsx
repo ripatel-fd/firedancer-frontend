@@ -1,7 +1,7 @@
 import { Box, Flex, IconButton, Text } from "@radix-ui/themes";
 import IdentityKey from "./IdentityKey";
 import { DropdownNav, NavHandler, NavLinks } from "./Nav";
-import { useMedia } from "react-use";
+import { useMedia } from "../../hooks/useCommon";
 import {
   epochThumbPadding,
   headerHeight,

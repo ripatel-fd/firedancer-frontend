@@ -1,5 +1,5 @@
 import { Flex, Text, Tooltip } from "@radix-ui/themes";
-import AutoSizer from "react-virtualized-auto-sizer";
+import AutoSizer from "../../../../components/AutoSizer";
 import styles from "./distributionBars.module.css";
 import { formatNumberLamports } from "../../../Overview/ValidatorsCard/formatAmt";
 import { maxSolDecimals } from "../../../../consts";

@@ -10,7 +10,7 @@ import {
 import styles from "./animatedInteger.module.css";
 import clsx from "clsx";
 import { Box, Flex, Text, type FlexProps } from "@radix-ui/themes";
-import { useUnmount } from "react-use";
+import { useUnmount } from "../hooks/useCommon";
 import { useAtomValue } from "jotai";
 import { nsPerMs } from "../consts";
 import { epochAtom, isDocumentVisibleAtom } from "../atoms";

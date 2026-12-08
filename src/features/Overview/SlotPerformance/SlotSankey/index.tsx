@@ -1,7 +1,7 @@
 import { useMemo } from "react";
 import { DisplayType, Sankey } from "../../../../sankey";
 import type { SankeyLinkDatum, DefaultLink } from "../../../../sankey";
-import AutoSizer from "react-virtualized-auto-sizer";
+import AutoSizer from "../../../../components/AutoSizer";
 import { useAtomValue } from "jotai";
 import {
   liveWaterfallAtom,
@@ -21,7 +21,7 @@ import {
   successfulSlotNodes,
   tileNodes,
 } from "./consts";
-import { sum } from "lodash";
+import { sum } from "../../../../commonUtils";
 import { useSlotQueryResponseDetailed } from "../../../../hooks/useSlotQuery";
 import {
   failureColor,

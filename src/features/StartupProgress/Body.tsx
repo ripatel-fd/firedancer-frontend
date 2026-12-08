@@ -16,7 +16,7 @@ import { MLogo } from "./Logo";
 import { appMaxWidth } from "../../consts";
 import Snapshot from "./Snapshot";
 import CatchingUp from "./CatchingUp";
-import { useMedia } from "react-use";
+import { useMedia } from "../../hooks/useCommon";
 import Supermajority from "./Supermajority";
 
 const classNames: { [phase in BootPhase]?: string } = {

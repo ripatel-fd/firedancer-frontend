@@ -13,7 +13,7 @@ import { catchingUpBarsPlugin } from "./catchingUpBarsPlugin";
 import { Box } from "@radix-ui/themes";
 import { useThrottledCallback } from "use-debounce";
 import { completedSlotAtom } from "../../../api/atoms";
-import { useMeasure } from "react-use";
+import { useMeasure } from "../../../hooks/useCommon";
 import type { CatchingUpRates } from "./useCatchingUpRates";
 
 const emptyChartData: uPlot.AlignedData = [[0], [null]];

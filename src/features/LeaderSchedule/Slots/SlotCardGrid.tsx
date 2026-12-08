@@ -7,7 +7,7 @@ import "react-circular-progressbar/dist/styles.css";
 import { useSlotQueryPublish } from "../../../hooks/useSlotQuery";
 import type { SlotPublish } from "../../../api/types";
 import { fixValue } from "../../../utils";
-import { usePrevious, useUnmount } from "react-use";
+import { usePrevious, useUnmount } from "../../../hooks/useCommon";
 import {
   defaultMaxComputeUnits,
   lamportsPerSol,

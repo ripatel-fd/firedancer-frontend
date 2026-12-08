@@ -1,5 +1,5 @@
 import { useMemo } from "react";
-import AutoSizer from "react-virtualized-auto-sizer";
+import AutoSizer from "./AutoSizer";
 import type { ComputedDatum, PieLayer } from "@nivo/pie";
 import { Pie } from "@nivo/pie";
 import styles from "./pieChart.module.css";

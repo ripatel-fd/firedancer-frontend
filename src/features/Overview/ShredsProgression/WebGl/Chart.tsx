@@ -1,6 +1,6 @@
 import { useLayoutEffect, useRef } from "react";
 
-import { useMeasure, useRafLoop } from "react-use";
+import { useMeasure, useRafLoop } from "../../../../hooks/useCommon";
 import { Box, Flex } from "@radix-ui/themes";
 import type { FlexProps } from "@radix-ui/themes";
 import { useShredsChartScale } from "../useShredsChartScale";

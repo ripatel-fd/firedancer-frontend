@@ -8,7 +8,7 @@ import CardValidatorSummary, {
   CardValidatorSummaryMobile,
 } from "./CardValidatorSummary";
 import { currentSlotAtom } from "../../../atoms";
-import { useMedia } from "react-use";
+import { useMedia } from "../../../hooks/useCommon";
 import clsx from "clsx";
 import { useSlotInfo } from "../../../hooks/useSlotInfo";
 import { mediumScreenMedia, wideScreenMedia } from "./consts";

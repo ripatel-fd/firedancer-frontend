@@ -1,6 +1,6 @@
 import { useAtomValue } from "jotai";
 import { useRef, useEffect } from "react";
-import { useInterval } from "react-use";
+import { useInterval } from "../../../hooks/useCommon";
 import { completedSlotAtom } from "../../../api/atoms";
 import { catchingUpStartSlotAtom, latestTurbineSlotAtom } from "./atoms";
 import { useEmaValue } from "../../../hooks/useEma";

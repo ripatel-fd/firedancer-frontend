@@ -1,4 +1,4 @@
-import { useInterval } from "react-use";
+import { useInterval } from "./useCommon";
 import { useWebSocketSend } from "../api/ws/utils";
 
 /** Ping on an interval to force ws disconnect detection */

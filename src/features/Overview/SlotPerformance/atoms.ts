@@ -8,7 +8,7 @@ import {
 import type { Epoch, TileType, TxnWaterfall } from "../../../api/types";
 import { atomWithImmer } from "jotai-immer";
 import { produce } from "immer";
-import { countBy, isEqual } from "lodash";
+import { countBy, isEqual } from "../../../commonUtils";
 import { tileTypeSchema } from "../../../api/entities";
 import {
   currentSlotAtom,

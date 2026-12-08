@@ -1,11 +1,11 @@
-import { useMeasure } from "react-use";
+import { useMeasure } from "../../../hooks/useCommon";
 import { useLayoutEffect, useMemo, useRef } from "react";
 import {
   tileBusyGreenColor,
   tileBusyRedColor,
   tileSparklineBackgroundColor,
 } from "../../../colors";
-import type { UseMeasureRef } from "react-use/lib/useMeasure";
+import type { UseMeasureRef } from "../../../hooks/useCommon";
 import type { ScaledPoint, SparklineRange } from "./useTileSparkline";
 import {
   sparkLineRange,

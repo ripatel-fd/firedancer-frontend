@@ -3,7 +3,7 @@ import { useSlotLanes } from "./useSlotLanes";
 import clsx from "clsx";
 import styles from "./slotLanes.module.css";
 import { memo } from "react";
-import { useMeasure } from "react-use";
+import { useMeasure } from "../../../hooks/useCommon";
 import Progress from "../../../components/Progress";
 import useNextSlot from "../../../hooks/useNextSlot";
 import { getCellsGap } from "./utils";

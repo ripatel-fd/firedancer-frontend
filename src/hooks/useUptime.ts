@@ -1,7 +1,7 @@
 import { useAtomValue } from "jotai";
 import { startupTimeAtom } from "../api/atoms";
 import { DateTime } from "luxon";
-import { useUpdate, useInterval } from "react-use";
+import { useUpdate, useInterval } from "./useCommon";
 import { slowDateTimeNow } from "../utils";
 
 export function useUptimeDuration(updateIntervalMs: number) {

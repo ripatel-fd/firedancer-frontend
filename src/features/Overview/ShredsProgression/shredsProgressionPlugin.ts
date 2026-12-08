@@ -22,7 +22,7 @@ import {
   shredSkippedColor,
 } from "../../../colors";
 import { smoothedNowMsAtom, skippedClusterSlotsAtom } from "../../../atoms";
-import { clamp } from "lodash";
+import { clamp } from "../../../commonUtils";
 import { ShredEvent } from "../../../api/entities";
 import {
   createLabelsState,

@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import AutoSizer from "react-virtualized-auto-sizer";
+import AutoSizer from "../../../../../components/AutoSizer";
 import {
   chartAxisColor,
   incomePerCuToggleControlColor,

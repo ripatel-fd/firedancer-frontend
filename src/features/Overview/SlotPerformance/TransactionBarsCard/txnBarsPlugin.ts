@@ -1,7 +1,7 @@
 import type { AlignedData, RectH } from "uplot";
 import { distr, SPACE_BETWEEN } from "./distr";
 import uPlot from "uplot";
-import { ceil, round } from "lodash";
+import { ceil, round } from "../../../../commonUtils";
 import { pointWithin, Quadtree } from "./quadTree";
 import type { MutableRefObject } from "react";
 import type { SlotTransactions } from "../../../../api/types";

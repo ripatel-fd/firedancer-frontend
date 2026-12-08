@@ -5,7 +5,7 @@ import {
   bootProgressPhasesAtom,
 } from "./atoms";
 import { useMemo } from "react";
-import { clamp, sum } from "lodash";
+import { clamp, sum } from "../../commonUtils";
 
 export function useOverallCompleteFraction(
   currentPhaseCompleteFraction: number,

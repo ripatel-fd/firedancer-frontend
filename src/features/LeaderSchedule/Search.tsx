@@ -10,7 +10,7 @@ import {
 } from "@radix-ui/themes";
 import { useAtomValue, useSetAtom } from "jotai";
 import { setSearchLeaderSlotsAtom, searchLeaderSlotsAtom } from "./atoms";
-import { useMount } from "react-use";
+import { useMount } from "../../hooks/useCommon";
 import {
   leaderSlotsAtom,
   myLateOrMissedVoteSlotsAtom,

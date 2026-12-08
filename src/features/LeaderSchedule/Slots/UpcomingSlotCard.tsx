@@ -12,7 +12,7 @@ import { useReducer } from "react";
 import { Duration } from "luxon";
 import { getDurationText, slowDateTimeNow } from "../../../utils";
 import PeerIcon from "../../../components/PeerIcon";
-import { useHarmonicIntervalFn, useMedia } from "react-use";
+import { useHarmonicIntervalFn, useMedia } from "../../../hooks/useCommon";
 import clsx from "clsx";
 import { useSlotInfo } from "../../../hooks/useSlotInfo";
 import { TimePopoverDropdown } from "../../../components/TimePopoverDropdown";

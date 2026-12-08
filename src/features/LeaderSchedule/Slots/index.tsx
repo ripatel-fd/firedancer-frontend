@@ -5,7 +5,7 @@ import { slotsPerLeader } from "../../../consts";
 import ResetLive from "./ResetLive";
 import { setSlotOverrideScrollAtom } from "../atoms";
 import Search from "../Search";
-import { useUnmount } from "react-use";
+import { useUnmount } from "../../../hooks/useCommon";
 import { resetScrollFuncsAtom } from "./atoms";
 import Hammer from "hammerjs";
 import { useEffect, useRef } from "react";

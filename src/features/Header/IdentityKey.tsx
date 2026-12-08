@@ -12,7 +12,7 @@ import type { PropsWithChildren } from "react";
 import { Fragment, useEffect } from "react";
 import { getSolString, getDurationValues } from "../../utils";
 import { formatNumber } from "../../numUtils";
-import { useMedia } from "react-use";
+import { useMedia } from "../../hooks/useCommon";
 import clsx from "clsx";
 import { useIdentityPeer } from "../../hooks/useIdentityPeer";
 import PopoverDropdown from "../../components/PopoverDropdown";

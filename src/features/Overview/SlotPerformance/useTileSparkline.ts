@@ -1,6 +1,6 @@
-import { mean } from "lodash";
+import { mean } from "../../../commonUtils";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { useInterval } from "react-use";
+import { useInterval } from "../../../hooks/useCommon";
 import { createClock, epochNow } from "../../../clockUtils";
 
 export const strokeLineWidth = 2;

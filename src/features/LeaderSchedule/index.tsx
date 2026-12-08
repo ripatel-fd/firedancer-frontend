@@ -7,7 +7,7 @@ import {
   slotNavFilterAtom,
   slotOverrideAtom,
 } from "../../atoms";
-import { useMount } from "react-use";
+import { useMount } from "../../hooks/useCommon";
 import { clusterIndicatorHeight, headerHeight } from "../../consts";
 
 const isVisibleAtom = atom(

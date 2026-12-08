@@ -8,7 +8,7 @@ import TilePrimaryStat from "./TilePrimaryStat";
 import TileBusy from "./TileBusy";
 import { liveIdlePerTileFamily, selectedSlotAtom } from "./atoms";
 import TileSparkLineExpandedContainer from "./TileSparkLineExpandedContainer";
-import { useMeasure } from "react-use";
+import { useMeasure } from "../../../hooks/useCommon";
 import { memo, type CSSProperties } from "react";
 import type { TileType } from "../../../api/types";
 import { useLastDefinedValue, useTileSparkline } from "./useTileSparkline";

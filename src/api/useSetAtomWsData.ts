@@ -11,7 +11,7 @@ import type {
 import { isEmaObjectKey } from "./worker/types";
 import { tpsBuffer } from "../features/Overview/TransactionsCard/tpsBuffer";
 import { DateTime } from "luxon";
-import { useInterval } from "react-use";
+import { useInterval } from "../hooks/useCommon";
 import {
   useThrottledCallbackIfVisible,
   useDebouncedCallbackIfVisible,

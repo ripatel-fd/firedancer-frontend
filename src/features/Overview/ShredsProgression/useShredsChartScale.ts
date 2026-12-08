@@ -1,4 +1,4 @@
-import { useMedia } from "react-use";
+import { useMedia } from "../../../hooks/useCommon";
 
 export function useShredsChartScale() {
   const isXL = useMedia("(max-width: 2100px)");

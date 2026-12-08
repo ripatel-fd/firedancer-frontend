@@ -1,5 +1,5 @@
 import { useMemo } from "react";
-import { useMeasure } from "react-use";
+import { useMeasure } from "../../../hooks/useCommon";
 
 const HEIGHT = 12;
 const STROKE_WIDTH = 2;

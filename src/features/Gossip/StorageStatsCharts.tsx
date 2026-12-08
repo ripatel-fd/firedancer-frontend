@@ -12,9 +12,9 @@ import type { GossipStorageStats } from "../../api/types";
 import { Box, Flex, Grid, Text } from "@radix-ui/themes";
 import { useValuePerSecond } from "../StartupProgress/useValuePerSecond";
 import type { ComputedDatum } from "@nivo/pie";
-import { sum } from "lodash";
+import { sum } from "../../commonUtils";
 import { StatCard } from "./StatCard";
-import { useHarmonicIntervalFn } from "react-use";
+import { useHarmonicIntervalFn } from "../../hooks/useCommon";
 import styles from "./storageStatsTable.module.css";
 import PieChart, {
   type PieCenteredMetricProps,
